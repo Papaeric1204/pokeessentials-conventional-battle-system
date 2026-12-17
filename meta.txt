@@ -1,0 +1,4 @@
+Name      = Eric's fake battle interception
+Version   = 1.0
+Essentials = 22
+Credits   = Eric
