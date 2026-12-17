@@ -1,4 +1,4 @@
-Name      = Eric's fake battle interception
+Name      = Eric's conventional battle system
 Version   = 1.0
 Essentials = 22
 Credits   = Eric
